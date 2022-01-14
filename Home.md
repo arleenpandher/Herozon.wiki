@@ -2,3 +2,4 @@ Welcome to the Bamazon wiki!
 
 * [MVP List](https://github.com/arleenpandher/Bamazon/wiki/MVP-List)
 * [Schema](https://github.com/arleenpandher/Bamazon/wiki/Postgresql-Database-Schema)
+* [Backend Routes](#link)

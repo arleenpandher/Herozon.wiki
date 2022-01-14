@@ -32,18 +32,21 @@
 * index on user_id
 * index on product_id 
 
-## Purchased Product Table
+## Cart Product Table
   
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, indexed     |
 | product_id  | integer   | not null, indexed     |
+| purchased   | boolean   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
 * index on user_id
 * index on product_id
+
+
 
 ## Product Database
 

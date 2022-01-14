@@ -18,7 +18,7 @@
 * GET /api/products/id - return product specific page 
 
 ### Cart
-* GET /api/user/id/ - returns the product home page 
+* GET /api/user/id/cart - returns the product home page 
 
 
 ### Reviews 

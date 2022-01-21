@@ -1,6 +1,6 @@
 ```{
 
-entities: {
+   entities: {
     users: {
         3: {
             id: 3,
@@ -59,5 +59,11 @@ entities: {
             descriptions: "Apple Iphone 12 Case with Pink butterflies",
             overall_ratings: 2.6
         }
-    }
-}
+    },
+   session: {
+            currentUserId: 3
+            },
+   errors: {
+           login: ["Incorrect username/password combination"]
+           }
+}```

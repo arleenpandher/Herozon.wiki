@@ -21,7 +21,7 @@ entities: {
             ratings: 5
         }
     },
-    purchased_products: {
+    transactions: {
         87: {
             id: 87,
             user_id: 3,
@@ -33,7 +33,7 @@ entities: {
             product_id: 46
         }
     },
-    purchased_products: {
+    cart: {
         76: {
             id: 76,
             user_id: 3,

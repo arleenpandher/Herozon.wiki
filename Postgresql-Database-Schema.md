@@ -1,4 +1,4 @@
-##  Users Table
+## ** users**
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -16,7 +16,7 @@
 * has many products
 * has many reviews
 
-## Review Table
+## **reviews**
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -32,7 +32,7 @@
 * index on user_id
 * index on product_id 
 
-## Purchased Product Table
+## **transactions**
   
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -45,7 +45,7 @@
 * index on user_id
 * index on product_id
 
-## Cart Table
+## **carts**
   
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -56,13 +56,24 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-## Product Database
+## **products**
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
 | description | string    | not null              |
+| service_id  | integer   | not null              |
+| image       | url       | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+## **service**
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| title       | string    | not null              |
 | image       | url       | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |

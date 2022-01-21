@@ -1,4 +1,6 @@
-Welcome to the Bamazon wiki!
+Welcome to the Herozon wiki!
+
+Live Link will go here!
 
 * [MVP List](https://github.com/arleenpandher/Bamazon/wiki/MVP-List)
 * [Schema](https://github.com/arleenpandher/Bamazon/wiki/Postgresql-Database-Schema)

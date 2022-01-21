@@ -6,7 +6,7 @@
 ## API Endpoints
 
 ### **users**
-* GET /api/users/:id - returns the user profile
+* `GET /api/users/:id` - returns the user profile
 * GET /api/users/:id/reviews - see all the reviews the user has posted
 * GET /api/users/:id/products - see all the products a user has purchased
 * POST /api/users - sign up

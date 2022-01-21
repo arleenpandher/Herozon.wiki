@@ -17,7 +17,8 @@ Bamazon is a clone of Amazon Basics.  This site will allow users to create a pro
 * Users should be able to buy products and they should show up in the users profile page 
 
 ## 5. Users should be able to search for Products (01/28/2022, 2 days)
-* Users should be able to search for a particular item that they are looking for 
+* Users should be able to search for a particular item that they are looking for
+* Users can view a single product 
 
 ## 6. Reviews (01/30/2022, 2 days)
 * Users should be able to add/edit/delete reviews and see those on the page 

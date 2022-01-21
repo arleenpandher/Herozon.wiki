@@ -1,4 +1,5 @@
-* / - Home Page 
+* / 
+* * Home Page 
 * /login - Session Form
 * /signup - Session Form 
 * /feed - Home Page with user logged in (Product Index, Product Index Item) 

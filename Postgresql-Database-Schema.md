@@ -1,4 +1,4 @@
-## <mark>users</mark>
+## ``users``
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
